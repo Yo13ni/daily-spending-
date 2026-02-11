@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">DailySpending</string>
+    <string name="total_this_month">Total This Month: %1$s</string>
+
+    <string-array name="expense_categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Utilities</item>
+        <item>Rent</item>
+        <item>Entertainment</item>
+        <item>Health</item>
+        <item>Education</item>
+        <item>Shopping</item>
+        <item>Travel</item>
+        <item>Personal Care</item>
+        <item>Gifts and Donations</item>
+        <item>Others</item>
+
+    </string-array>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string-array name="currencies">
+        <item>USD ($)</item>
+        <item>EUR (€)</item>
+        <item>GBP (£)</item>
+        <item>JPY (¥)</item>
+    </string-array>
+
+</resources>
